@@ -1,0 +1,6 @@
+EmployeeID,EmployeeName,Email,HireDate,DepartmentID,Status
+1001,Aarav Sharma,aarav.sharma@example.com,2024-01-15,101,Active
+1002,Priya Patel,priya.patel@example.com,2023-11-02,102,Active
+1003,Rohan Das,rohan.das@example.com,2025-03-10,101,Active
+1004,Ananya Singh,ananya.singh@example.com,2022-07-21,103,Inactive
+1005,Karan Mehta,karan.mehta@example.com,2024-09-05,102,Active
